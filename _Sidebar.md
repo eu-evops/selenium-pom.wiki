@@ -6,3 +6,4 @@ Technical
 * [Page sections](Page-Sections)
 * [Page factory](PageFactory)
 * [WebDriver Factory](WebDriverFactory)
+* [Dependency injection](Dependency-Injection)
