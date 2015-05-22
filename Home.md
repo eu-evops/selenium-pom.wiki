@@ -4,6 +4,8 @@
 
 Selenium POM (Page Object Model) is a Java framework that provides ability to descrbie your web application as a hierarchy of models and adding helper methods for most common functions such us double click, or get value.
 
+![Visual](https://raw.githubusercontent.com/wiki/sponte/selenium-pom/images/selenium-pom.png)
+
 ## How do I get it ##
 
 Simplest approach is to use Maven, please add this to your pom file:
