@@ -12,7 +12,7 @@ Simplest approach is to use Maven, please add this to your pom file:
 <dependency>
     <groupId>uk.sponte.automation</groupId>
     <artifactId>selenium-pom</artifactId>
-    <version>1.0.2</version>
+    <version>1.0.3</version>
     <scope>test</scope>
 </dependency>
 ```
