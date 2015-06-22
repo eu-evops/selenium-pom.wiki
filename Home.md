@@ -51,4 +51,4 @@ searchResult.get().select();
 
 ```
 
-Please continue reading: [setup](setup.md)
+Please continue reading: [Setup](Setup)
