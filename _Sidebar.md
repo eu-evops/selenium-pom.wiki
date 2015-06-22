@@ -1,5 +1,6 @@
 Introduction
 * [Getting Started](Getting-Started)
+* [Setup](Setup)
 
 Technical
 * [Page objects](Page-Objects)
