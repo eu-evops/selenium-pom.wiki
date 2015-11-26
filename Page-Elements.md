@@ -70,3 +70,5 @@ public interface WebElementExtensions {
     void waitUntilVisible() throws TimeoutException;
 }
 ```
+
+Continue reading about [Page Sections](Page-Sections).
