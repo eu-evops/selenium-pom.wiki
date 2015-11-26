@@ -30,8 +30,6 @@ MyPageClass myPage = pageFactory.get(MyPageClass.class);
 Above will configure default dependency management for PageFactory and use default WebDriverFactory. You can control which local browsers are used using following system property **selenium.webdriver**. It understands following, self-explonatory keys (case insensitive): 
 * firefox
 * chrome
-* ie
-* iexplore
-* internet explorer
+* ie, iexplore or internet explorer
 
 Please continue reading at [Page-Objects](Page-Objects)
