@@ -1,1 +1,1 @@
-@wip
+Page sections are very similar to page objects, the only difference is that they don't describe the whole page, but instead, they describe distinct area on the page. An example of a page below
