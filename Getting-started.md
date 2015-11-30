@@ -71,3 +71,6 @@ searchResult.get().select();
 ```
 
 Please refer to [TestPage.java](src/test/java/uk/sponte/automation/seleniumpom/testobjects/pages/TestPage.java) for more examples
+
+
+Continue reading at [Setup](Setup)
