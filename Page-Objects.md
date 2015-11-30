@@ -1,6 +1,6 @@
-Page objects are very similar to page objects in selenium. Define a class and configure your fields and helper methods. Then use PageFactory to return a page instance. Page factory wires up your fields to the browser.
+Page objects are very similar to page objects in selenium, in fact, you can use Selenium-POM to prepare existing selenium page objects. In order to use Selenium-POM, define a class and configure fields and helper methods. Then use PageFactory to return the page instance. Page factory wires up all the fields to code that will talk to the browser when you call it - there is not interaction with Selenium at the point where you initialise the page.
 
-You use PageElement to expose html elements and use selenium's find by annotations to find elements in the HTML document:
+You can use PageElement or selenium's WebElement to expose html elements and use selenium's find by annotations:
 
 ```java
 public class Homepage {
@@ -43,4 +43,3 @@ public class Homepage {
 ```
 
 Continue reading about [Page Elements](Page-Elements)
-
