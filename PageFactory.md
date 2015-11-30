@@ -81,4 +81,6 @@ Homepage.class.newInstance()
 
 It would then use created object to link it to WebDriver calls.
 
-There is an obvious drawback here - if your page object has a constructor expecting arguments - this would fail. This is where you'd need to implement [DependencyInjector](src/main/java/uk/sponte/automation/seleniumpom/dependencies/DependencyInjector.java). For more information on DependencyInjection, please visit [Dependency Injection](Dependency-Injection) page.
+There is an obvious drawback here - if your page object has a constructor expecting arguments - this would fail. This is where you'd need to implement [DependencyInjector](src/main/java/uk/sponte/automation/seleniumpom/dependencies/DependencyInjector.java).
+
+For more information on DependencyInjection, please visit [Dependency Injection](Dependency-Injection) page.
