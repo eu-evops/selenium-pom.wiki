@@ -4,8 +4,9 @@ Introduction
 
 Technical
 * [Page objects](Page-Objects)
-* [Page elements](Page-Elements)
 * [Page sections](Page-Sections)
+* [Collections / Lists](Collections)
+* [Page elements](Page-Elements)
 * [Page factory](PageFactory)
 * [WebDriver Factory](WebDriverFactory)
 * [Dependency injection](Dependency-Injection)
