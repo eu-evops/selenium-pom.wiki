@@ -10,11 +10,11 @@ We're going to look at google search example as it is one of the most popular we
 
 This is how google search results looks like:
 
-![](/Page-Sections/google-home.png)
+![](wiki/Page-Sections/google-home.png)
 
 Below you can see an example of mapping that page to page objects and sections:
 
-![](/Page-Sections/selenium-pom.png)
+![](wiki/Page-Sections/selenium-pom.png)
 
 You can see following hierarchy of models:
 
