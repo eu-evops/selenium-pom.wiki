@@ -63,8 +63,6 @@ PageFactory pageFactory = new PageFactory(new MyCustomWebDriverFactory());
 
 Now you have complete control over your WebDriver instance, you can implement the behaviour you want and plug it into selenium-pom framework.
 
-For more information on WebDriverFactory please visit [WebDriverFactory](WebDriverFactory) page.
-
 ### Dependency injection
 
 Selenium-POM uses [Dependency Injection](https://en.wikipedia.org/wiki/Dependency_injection). Default implementation uses [newInstance()](https://docs.oracle.com/javase/8/docs/api/java/lang/Class.html#newInstance--) method on the class objects when you ask it for page object models, for instance following code:
