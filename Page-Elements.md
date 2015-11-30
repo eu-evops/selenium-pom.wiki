@@ -71,4 +71,4 @@ public interface WebElementExtensions {
 }
 ```
 
-Continue reading about [Page Factory](PageFactory).
+Continue reading about [Page Filters](PageFilters).
