@@ -7,3 +7,52 @@ The main purposes are maintenance and reusability. Most of web pages would use p
 ## Example
 
 We're going to look at google search example as it is one of the most popular websites and most people are familiar with it.
+
+This is how google search results looks like:
+
+![](/Page-Sections/google-home.png)
+
+Below you can see an example of mapping that page to page objects and sections:
+
+![](/Page-Sections/selenium-pom.png)
+
+You can see following hierarchy of models:
+
+* Homepage
+	* SearchForm
+		* query - text field
+		* searchFor - method doing a search
+
+* SearchResultsPage
+	* resultsStats - page element with results statistics
+	* SearchResults section
+		* results - array with individual results
+			* link
+			* description
+			* select method
+			* getUrl method
+
+With this structure it's very easy to write and navigate your test, example from java8:
+
+```java
+PageFactory pageFactory = new PageFactory();
+Homepage homepage = pageFactory.get(Homepage.class);
+
+homepage.searchForm.searchFor("selenium");
+
+SearchResultsPage searchResults = pageFactory.get(SearchResultsPage.class);
+searchResults.resultsStats.waitFor(); // This will wait for this element to appear on the page
+Optional<SearchResult> searchResult = searchResults
+	.results
+	.stream()
+	.filter(r -> r.getUrl().contains("seleniumhq.com"))
+	.findAny();
+
+if(!searchResult.isPresent()) {
+	throw new RuntimeException("Could not find result with url containing seleniumhq.com");
+}
+
+// Calls get() on the optional to get SearchResult instance, and calls our helper select method to click on the result
+searchResult.get().select();
+
+```
