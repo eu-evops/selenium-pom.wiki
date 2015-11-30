@@ -1,6 +1,6 @@
 ## Page elements
 
-PageElement is a thin wrapper around Selenium's WebElement which provides following helper methods:
+PageElement is a thin wrapper around Selenium's WebElement and it provides following helper methods:
 
 ```java
 public interface WebElementExtensions {
