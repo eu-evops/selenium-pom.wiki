@@ -56,3 +56,5 @@ if(!searchResult.isPresent()) {
 searchResult.get().select();
 
 ```
+
+Continue reading about [[Collections]]
