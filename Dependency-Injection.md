@@ -8,4 +8,4 @@ public interface DependencyInjector {
 }
 ```
 
-This overwrites Selenium-POM dependency injection all together and hands it over to your custom implementation. You can find example Google Guice integration at https://github.com/sponte/selenium-pom-example
+This overwrites Selenium-POM dependency injection all together and hands it over to your custom implementation. You can find example Google Guice integration at https://github.com/sponte/selenium-pom-example, specifically under https://github.com/sponte/selenium-pom-example/blob/master/src/test/java/GoogleGuiceDependencyInjectionTest.java
