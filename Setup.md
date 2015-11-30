@@ -12,7 +12,7 @@ Add this to your pom.xml file
 
 ## Project setup
 
-You will need to configure selenium-pom page factory. Selenium-POM comes with a default dependency injection mechanism which is very basic. It creates new objects for each dependency it needs. This means all your page sections and pages will be created per request.
+You will need to configure selenium-pom page factory. Selenium-POM comes with a default dependency injection mechanism which is very basic. It creates new objects for each dependency it needs using ```Class.newInstance()```. This means all your page sections and pages will be created per request.
 
 Selenium-POM also comes with very basic WebDriver factory which only supports three different types of local browsers - firefox, chrome and internet explorer. However, you can write your own dependency factory and register with DefaultDepenendecyInjectorImpl or use something like google guice for a full blown solution. I will release selenium-pom-guice package at some point.
 
@@ -31,5 +31,22 @@ Above will configure default dependency management for PageFactory and use defau
 * firefox
 * chrome
 * ie, iexplore or internet explorer
+
+## WebDriver factory
+
+Most people will want to use their own way of managing WebDriver instances. You can do it while still using default dependency injection, how you do it is as follows:
+
+```java
+DefaultDependencyInjectorImpl dependencyInjector = new DefaultDependencyInjectorImpl();
+dependencyInjector.registerFactory(WebDriver.class,
+                new DependencyFactory<WebDriver>() {
+                    @Override
+                    public WebDriver get() {
+                        return new FirefoxDriver();
+                    }
+                });
+```
+
+That way you have full control over your WebDriver instance. The default implementation for WebDriverFactory can be found at https://github.com/sponte/selenium-pom/blob/develop/src/main/java/uk/sponte/automation/seleniumpom/dependencies/WebDriverFactory.java.
 
 Please continue reading at [Page-Objects](Page-Objects)
