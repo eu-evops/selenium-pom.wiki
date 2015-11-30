@@ -9,7 +9,7 @@ You might be thinking _but selenium already has [Page Object Model](https://code
 This can be broken into following model classes:
 
 
-![Visual](Home/selenium-pom.png)
+![Visual](wiki/Home/selenium-pom.png)
 
 You can see following hierarchy of models:
 
