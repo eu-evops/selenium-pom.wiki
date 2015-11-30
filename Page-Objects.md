@@ -42,4 +42,4 @@ public class Homepage {
 }
 ```
 
-Continue reading about [Page Elements](Page-Elements)
+Continue reading about [Page Sections](PageSections)
