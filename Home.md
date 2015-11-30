@@ -4,12 +4,12 @@ Selenium POM (Page Object Model) is a Java framework that provides ability to de
 
 You might be thinking _but selenium already has [Page Object Model](https://code.google.com/p/selenium/wiki/PageObjects), why would I use another framework?_ And you would be partially right. Selenium does indeed provide page object model but it is limited to a flat structure of models. What Selenium-POM provides is an ability to describe your page as a hierarchy of models. For example, have a look at google's search results page:
 
-![Google search results page](/Home/google-home.png)
+![Google search results page](google-home.png)
 
 This can be broken into following model classes:
 
 
-![Visual](/Home/selenium-pom.png)
+![Visual](selenium-pom.png)
 
 You can see following hierarchy of models:
 
